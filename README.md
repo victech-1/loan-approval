@@ -112,7 +112,7 @@ This approach balances model performance and computational efficiency.
 The final trained pipeline (including preprocessing and model) is saved using **joblib**:
 
 ```
-loan_model.joblib
+best_model.joblib
 ```
 
 Saving the full pipeline ensures consistent preprocessing during inference.
